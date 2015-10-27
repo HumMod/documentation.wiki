@@ -1,6 +1,3 @@
-Documentation we're working on:
+# What is HumMod?
 
-* HumMod
-* Editor
-* Navigator
-* DESolver
+HumMod is a Human Model Solver.
